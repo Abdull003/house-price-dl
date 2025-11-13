@@ -1,0 +1,19 @@
+# Python environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# MLflow logs
+mlruns/
+
+# Model files
+*.h5
+*.pkl
+
+# Dataset files
+*.csv
+
+# Mac/Windows hidden files
+.DS_Store
